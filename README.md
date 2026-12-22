@@ -132,11 +132,10 @@ MIT. See LICENSE.
   them its "Lines" experiment and the "Awesome Audio Player" and
   "CircleLineNERDDISCO" pens. They are drawn from scratch.
 
-<!-- live-links -->
-**Live:** [gitguy268.github.io/Vinyl-Player](https://gitguy268.github.io/Vinyl-Player/) · [vinyl-player-chi.vercel.app](https://vinyl-player-chi.vercel.app)
-<!-- /live-links -->
+![The record player page with an empty tracklist](docs/screenshot.jpg)
 
-<!-- run-steps:start -->
+**Live:** [gitguy268.github.io/Vinyl-Player](https://gitguy268.github.io/Vinyl-Player/) · [vinyl-player-chi.vercel.app](https://vinyl-player-chi.vercel.app)
+
 ## Run it locally, step by step
 
 1. **Get the code:**
@@ -147,7 +146,6 @@ MIT. See LICENSE.
    ```
 
 2. **Open `index.html`** by double-clicking it. There is nothing to install or build.
-<!-- run-steps:end -->
 
 ## Play albums from Vinyl Shelf
 
